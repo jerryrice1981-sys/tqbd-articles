@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Problem Solving: Cutting Through the Alphabet Soup — The Quality Breakdown</title>
+  <meta name="description" content="A3, Toyota Kata, 8D, RCCA, CAPA, Six Sigma—Jerry Rice breaks down the three camps of problem solving, why investigations fail, and how to prevent recurrence." />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Lora:ital,wght@0,500;0,600;1,400;1,500&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+
+  <!-- TOP NAVIGATION -->
+  <nav class="site-nav" aria-label="Primary navigation">
+    <div class="site-nav-inner">
+      <a class="site-brand" href="https://www.thequalitybreakdown.com/home">
+        <img src="../assets/tqbd-logo-dark.png" alt="The Quality Breakdown" />
+      </a>
+      <ul class="site-nav-links">
+        <li><a href="https://www.thequalitybreakdown.com/home">Home</a></li>
+        <li><a href="https://www.thequalitybreakdown.com/episodes">Episodes</a></li>
+        <li><a href="../" class="is-active">Articles</a></li>
+        <li><a href="https://www.thequalitybreakdown.com/learning">Learning</a></li>
+        <li><a href="https://www.thequalitybreakdown.com/about-us">About Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- EDITORIAL HERO BANNER -->
+  <header class="article-hero">
+    <div class="article-hero-inner">
+      <div class="hero-eyebrow">
+        <span class="ep-pill">Season 1 · Episode 3</span>
+        <a class="hero-crumb" href="../">← All Articles</a>
+      </div>
+      <h1>Problem Solving: Cutting Through the Alphabet Soup</h1>
+      <p class="article-deck">A3, TWI, Toyota Kata, 8D, RCCA, CAPA, Six Sigma—how to match the right method to the problem, avoid jumping to solutions, and stop blaming "operator error."</p>
+      <div class="hero-meta-bar">
+        <div class="hero-byline">By Jerry Rice <span>· 7 min read</span></div>
+        <a
+          class="pdf-btn"
+          href="./S01-EP03-Problem-Solving-Alphabet-Soup.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN ARTICLE CONTENT -->
+  <main class="article-main">
+    <article>
+
+      <!-- PRINT-ONLY MASTHEAD -->
+      <header class="print-header">
+        <div class="print-brand">
+          <span>The Quality Breakdown</span>
+          <span>Season 1 · Episode 3 Companion Article</span>
+        </div>
+        <h1 class="print-title">Problem Solving: Cutting Through the Alphabet Soup</h1>
+        <p class="print-meta"><strong>By Jerry Rice</strong> · articles.thequalitybreakdown.com</p>
+      </header>
+
+      <!-- KEY TAKEAWAYS -->
+      <aside class="takeaways" aria-label="Key Takeaways">
+        <div class="takeaways-label">Key Takeaways</div>
+        <ul>
+          <li><strong>Know whether you are fixing or improving:</strong> Corrective action is reactive (getting back to standard), while continual improvement is proactive (setting a higher standard).</li>
+          <li><strong>Match the camp to the stakes:</strong> Use Lean tools (A3, Kata) for daily flow, 8D/CAPA for compliance and crisis, and Six Sigma/Shainin only for chronic or high-stakes technical problems.</li>
+          <li><strong>CAPA is governance; 8D is methodology:</strong> CAPA defines the system audit trail and effectiveness check, while 8D is a structured investigation you can run inside CAPA.</li>
+          <li><strong>Diagnose before solving—and stay blameless:</strong> 5-Why and Fishbones only generate hypotheses. Verify with data, never stop at "operator error," and always <em>Look Across</em> and <em>Look Ahead</em>.</li>
+        </ul>
+      </aside>
+
+      <!-- SECTION 1 -->
+      <section class="article-section">
+        <div class="section-kicker">01 · Clarity Before Templates</div>
+        <h2>Problem Solving, Corrective Action, and Continual Improvement</h2>
+
+        <p class="lead-para">If you have spent any time in manufacturing or quality, you have probably run into the alphabet soup of problem solving. Is it an A3? TWI Job Analysis? Toyota Kata? 8D? RCCA? CAPA? Six Sigma? In my opinion, the answer is yes. They can all be considered problem solving, and there are several more approaches we did not even name. It gets confusing fast. Where I have seen organizations get into trouble is when they only know one approach, so that is how they try to solve every problem. It is the old saying: if all you have is a hammer, everything looks like a nail.</p>
+
+        <p>Before you grab a form or a template, it helps to be clear on what you are actually trying to do. Are you trying to fix a broken process, or are you trying to get better at something that is already working?</p>
+
+        <p>Problem solving is a broader topic than most of us give it credit for. Humans solve problems all day long. If you are hungry and there is no food in the house, that is a problem. Your current state is hungry, and your desired state is full. You could run a root cause analysis on why the pantry is empty, though most of us just make a grocery list, check if we have enough gas and money, adjust the list when prices are higher than expected, and come home with bread, bologna, and cheese.</p>
+
+        <p>In a business, problem solving shows up in two main ways. The first is <strong>corrective action</strong>, which is reactive. Something broke, a target was missed, a customer rejected a part, or an audit failed. The current state is worse than the standard, and your job is to get back to standard and make sure it does not happen again. The second is <strong>continual improvement</strong>, which is proactive. Nothing is technically broken, and there are no nonconformities, but you want the process to be faster, cheaper, safer, or easier. You are trying to establish a new, higher standard.</p>
+
+        <!-- FIGURE 1 -->
+        <figure class="figure-card">
+          <div class="figure-title">Figure 1 · Two Modes of Business Problem Solving</div>
+          <svg viewBox="0 0 680 184" role="img" aria-label="Comparison of Corrective Action (Reactive: restore standard) versus Continual Improvement (Proactive: raise the standard)">
+            <!-- Left: Corrective Action -->
+            <rect x="6" y="8" width="322" height="168" rx="10" fill="#FAF7F2" stroke="#C8673A" stroke-width="1.6" />
+            <rect x="6" y="8" width="322" height="34" rx="10" fill="#C8673A" />
+            <rect x="6" y="28" width="322" height="14" fill="#C8673A" />
+            <text x="167" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="800" fill="#FAF7F2" letter-spacing="0.8">CORRECTIVE ACTION · REACTIVE</text>
+            <g font-family="Lato, sans-serif" font-size="12.5" fill="#2C2416">
+              <text x="26" y="68" font-weight="700" fill="#C8673A">Trigger:</text>
+              <text x="82" y="68">Broken process, reject, or failed audit</text>
+              <text x="26" y="96" font-weight="700" fill="#C8673A">Gap:</text>
+              <text x="82" y="96">Current state is below the standard</text>
+              <text x="26" y="124" font-weight="700" fill="#C8673A">Goal:</text>
+              <text x="82" y="124">Restore standard &amp; prevent recurrence</text>
+              <text x="26" y="152" font-weight="700" fill="#7A6A52">Best fit:</text>
+              <text x="82" y="152" fill="#7A6A52">8D, RCCA, CAPA (plus Six Sigma if chronic)</text>
+            </g>
+
+            <!-- Right: Continual Improvement -->
+            <rect x="352" y="8" width="322" height="168" rx="10" fill="#FAF7F2" stroke="#5C7A5C" stroke-width="1.6" />
+            <rect x="352" y="8" width="322" height="34" rx="10" fill="#5C7A5C" />
+            <rect x="352" y="28" width="322" height="14" fill="#5C7A5C" />
+            <text x="513" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="800" fill="#FAF7F2" letter-spacing="0.8">CONTINUAL IMPROVEMENT · PROACTIVE</text>
+            <g font-family="Lato, sans-serif" font-size="12.5" fill="#2C2416">
+              <text x="372" y="68" font-weight="700" fill="#5C7A5C">Trigger:</text>
+              <text x="428" y="68">Nothing is broken; chasing a stretch goal</text>
+              <text x="372" y="96" font-weight="700" fill="#5C7A5C">Gap:</text>
+              <text x="428" y="96">Desire for faster, cheaper, safer, easier</text>
+              <text x="372" y="124" font-weight="700" fill="#5C7A5C">Goal:</text>
+              <text x="428" y="124">Establish a new, higher standard</text>
+              <text x="372" y="152" font-weight="700" fill="#7A6A52">Best fit:</text>
+              <text x="428" y="152" fill="#7A6A52">A3, TWI, Toyota Kata, Six Sigma</text>
+            </g>
+          </svg>
+          <figcaption><strong>Pick the mode first:</strong> Trying to push proactive improvement through a reactive compliance form creates bureaucratic gridlock.</figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section class="article-section">
+        <div class="section-kicker">02 · Navigating the Landscape</div>
+        <h2>The Three Camps</h2>
+
+        <p>Most of the methods you hear about fall into one of three camps.</p>
+
+        <p>The first camp is <strong>Lean and Daily Flow</strong>, which includes tools like A3s, TWI Job Analysis, and Toyota Kata. Operational excellence and lean practitioners live here. These tools blur the line between corrective action and continual improvement because they treat both as scientific thinking—looking at the gap between where you are and where you want to be. You can use an A3 to fix a cycle-time problem, though these tools really shine when nothing is broken and you are chasing a stretch goal.</p>
+
+        <p>The second camp is <strong>Compliance and Crisis</strong>, where you find 8D, RCCA, and CAPA. This is what most people in quality think of when they hear "problem solving." These are built for reactive corrective action. I generally recommend against trying to force proactive continual improvement through a formal CAPA or 8D system. When companies do that, they usually end up in bureaucratic gridlock, drowning in paper compliance for things that were never broken in the first place.</p>
+
+        <p>The third camp is <strong>Statistical and Analytical</strong>, which includes Six Sigma and Shainin techniques. These can be used reactively or proactively, though they require a heavy investment in time, data, and people. You would not use Six Sigma to figure out why the trash cans are not getting emptied. Save it for high-stakes breakthrough improvements or chronic technical defects that you have already 8D'd to death and still cannot solve.</p>
+
+        <!-- FIGURE 2 -->
+        <figure class="figure-card">
+          <div class="figure-title">Figure 2 · The Three Camps of Problem Solving</div>
+          <svg viewBox="0 0 680 220" role="img" aria-label="Three camps of problem solving: Lean and Daily Flow, Compliance and Crisis, and Statistical and Analytical">
+            <!-- Camp 1 -->
+            <rect x="4" y="6" width="214" height="208" rx="10" fill="#FAF7F2" stroke="#5C7A5C" stroke-width="1.6" />
+            <rect x="4" y="6" width="214" height="38" rx="10" fill="#5C7A5C" />
+            <rect x="4" y="30" width="214" height="14" fill="#5C7A5C" />
+            <text x="111" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="#FAF7F2">1 · LEAN &amp; DAILY FLOW</text>
+            <text x="111" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="700" fill="#5C7A5C">A3 · TWI · Toyota Kata</text>
+            <line x1="20" y1="76" x2="202" y2="76" stroke="#DFD5C3" />
+            <g font-family="Lato, sans-serif" font-size="11.5" fill="#2C2416">
+              <text x="18" y="98">• Scientific thinking on daily</text>
+              <text x="27" y="114">current-vs-target gaps</text>
+              <text x="18" y="138">• Shines on proactive stretch</text>
+              <text x="27" y="154">goals &amp; flow improvements</text>
+              <text x="18" y="178">• Lightweight, coaching-driven</text>
+              <text x="27" y="194">rather than form-heavy</text>
+            </g>
+
+            <!-- Camp 2 -->
+            <rect x="233" y="6" width="214" height="208" rx="10" fill="#FAF7F2" stroke="#C8673A" stroke-width="1.6" />
+            <rect x="233" y="6" width="214" height="38" rx="10" fill="#C8673A" />
+            <rect x="233" y="30" width="214" height="14" fill="#C8673A" />
+            <text x="340" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="#FAF7F2">2 · COMPLIANCE &amp; CRISIS</text>
+            <text x="340" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="700" fill="#C8673A">8D · RCCA · CAPA</text>
+            <line x1="249" y1="76" x2="431" y2="76" stroke="#DFD5C3" />
+            <g font-family="Lato, sans-serif" font-size="11.5" fill="#2C2416">
+              <text x="247" y="98">• Built specifically for reactive</text>
+              <text x="256" y="114">corrective action</text>
+              <text x="247" y="138">• Containment, root cause,</text>
+              <text x="256" y="154">verification &amp; audit trail</text>
+              <text x="247" y="178">• Avoid forcing routine CI into</text>
+              <text x="256" y="194">formal CAPA/8D paperwork</text>
+            </g>
+
+            <!-- Camp 3 -->
+            <rect x="462" y="6" width="214" height="208" rx="10" fill="#FAF7F2" stroke="#8B5E2A" stroke-width="1.6" />
+            <rect x="462" y="6" width="214" height="38" rx="10" fill="#8B5E2A" />
+            <rect x="462" y="30" width="214" height="14" fill="#8B5E2A" />
+            <text x="569" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="#FAF7F2">3 · STATISTICAL</text>
+            <text x="569" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="700" fill="#8B5E2A">Six Sigma · Shainin</text>
+            <line x1="478" y1="76" x2="660" y2="76" stroke="#DFD5C3" />
+            <g font-family="Lato, sans-serif" font-size="11.5" fill="#2C2416">
+              <text x="476" y="98">• Heavy investment in time,</text>
+              <text x="485" y="114">data &amp; technical talent</text>
+              <text x="476" y="138">• Reserve for high-stakes</text>
+              <text x="485" y="154">breakthrough improvements</text>
+              <text x="476" y="178">• Ideal for chronic defects that</text>
+              <text x="485" y="194">8D alone could not crack</text>
+            </g>
+          </svg>
+          <figcaption><strong>Right tool, right job:</strong> You don't need Six Sigma to find out why the trash isn't emptied—and you shouldn't drown simple improvements in CAPA red tape.</figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section class="article-section">
+        <div class="section-kicker">03 · Demystifying Reactive Tools</div>
+        <h2>8D, RCCA, and CAPA: Same Tool, Different Badge?</h2>
+
+        <p>When it comes to reactive corrective action, people often ask which method is best. In most cases, you do not get to choose. If you are in an FDA-regulated industry, you are required to have a formal CAPA process. If you are in automotive or aerospace, your customers will usually ask for an 8D. And if it is an internal audit finding or a shop-floor issue, you might see RCCA (Root Cause Corrective Action), which is really an industry shorthand with no single mandated format.</p>
+
+        <p>It is also worth clearing up a common misconception: CAPA and 8D are not actually the same kind of thing. CAPA is a quality system requirement. It defines the governance, accountability, and audit trail your system has to maintain. 8D is a problem-solving methodology—a structured way for a team to work through an issue. Plenty of companies run an 8D investigation right inside their CAPA process.</p>
+
+        <blockquote class="pullquote">
+          <p>“CAPA is a quality system requirement. 8D is a problem-solving methodology. Plenty of companies run an 8D investigation right inside their CAPA process.”</p>
+        </blockquote>
+
+        <p>Still, the investigative core across all of them is very similar. You have to contain the issue if the customer or safety is at risk, define the problem clearly, dig past the symptoms to find the real causes, put a permanent fix in place, and verify that it worked.</p>
+
+        <p>Where they tend to feel different in practice is pacing and formality. Automotive customers using 8D often want containment within a day or two and a corrective action plan within 30 days. Disciplined 8D (if you actually follow a guide like AIAG CQI-20 or AS13000 instead of just filling out a form) puts heavy emphasis on verifying your fix in D5 and validating it in D6. A formal CAPA, on the other hand, is wrapped in tighter quality system controls—ECO approvals, risk management updates, and formal sign-offs—and requires a documented, time-delayed effectiveness check on live production data before you can close it. It is completely normal for a CAPA to take months to close.</p>
+
+        <!-- FIGURE 3 -->
+        <figure class="figure-card">
+          <div class="figure-title">Figure 3 · How 8D Fits Inside a CAPA Quality System</div>
+          <svg viewBox="0 0 680 198" role="img" aria-label="Diagram showing CAPA as outer quality system governance containing 8D structured team investigation inside">
+            <!-- Outer CAPA Governance Wrapper -->
+            <rect x="6" y="8" width="668" height="182" rx="12" fill="#EDE6D8" stroke="#8B5E2A" stroke-width="2" />
+            <text x="24" y="32" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="800" fill="#8B5E2A" letter-spacing="0.8">CAPA · QUALITY SYSTEM GOVERNANCE (FDA / ISO REQUIREMENT)</text>
+            <text x="24" y="49" font-family="Lato, sans-serif" font-size="11.5" fill="#7A6A52">ECO approvals · Risk management updates · Formal sign-offs · Time-delayed effectiveness check (often months to close)</text>
+
+            <!-- Inner 8D Methodology Box -->
+            <rect x="24" y="64" width="632" height="110" rx="10" fill="#FAF7F2" stroke="#5C7A5C" stroke-width="1.8" />
+            <text x="42" y="88" font-family="Montserrat, sans-serif" font-size="11.5" font-weight="800" fill="#5C7A5C" letter-spacing="0.8">8D / RCCA · STRUCTURED TEAM INVESTIGATION (AIAG CQI-20 / AS13000)</text>
+
+            <!-- 5 Core Steps inside 8D -->
+            <rect x="42" y="102" width="110" height="56" rx="6" fill="#F5F0E8" stroke="#C8B89A" />
+            <text x="97" y="124" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#C8673A">Contain</text>
+            <text x="97" y="141" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" fill="#2C2416">24–48 hrs (D3)</text>
+
+            <rect x="164" y="102" width="110" height="56" rx="6" fill="#F5F0E8" stroke="#C8B89A" />
+            <text x="219" y="124" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#8B5E2A">Define</text>
+            <text x="219" y="141" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" fill="#2C2416">Is / Is-Not (D2)</text>
+
+            <rect x="286" y="102" width="110" height="56" rx="6" fill="#F5F0E8" stroke="#C8B89A" />
+            <text x="341" y="124" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#8B5E2A">Root Cause</text>
+            <text x="341" y="141" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" fill="#2C2416">Verify data (D4)</text>
+
+            <rect x="408" y="102" width="110" height="56" rx="6" fill="#F5F0E8" stroke="#C8B89A" />
+            <text x="463" y="124" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#5C7A5C">Fix &amp; Verify</text>
+            <text x="463" y="141" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" fill="#2C2416">D5 / D6 (~30d)</text>
+
+            <rect x="530" y="102" width="110" height="56" rx="6" fill="#F5F0E8" stroke="#C8B89A" />
+            <text x="585" y="124" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#5C7A5C">Prevent</text>
+            <text x="585" y="141" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" fill="#2C2416">Look Across (D7)</text>
+          </svg>
+          <figcaption><strong>Not an either/or choice:</strong> CAPA governs accountability and compliance closure, while 8D gives your team the disciplined investigative engine inside it.</figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section class="article-section">
+        <div class="section-kicker">04 · Avoiding the Traps</div>
+        <h2>Where Problem Solving Usually Breaks Down</h2>
+
+        <p>During the episode, Doug brought up Duke Okes' 10-step method, which splits problem solving into two stages: five steps to diagnose the cause, and five steps to find and lock in the solution. There is a good reason for that split. Human beings are wired to jump to solutions. The second someone in the room says, "I know what's wrong, we need a new fixture," everyone's brain starts looking for causes that lead to that fixture. Keeping solutions off the table until you finish diagnosing the problem is half the battle.</p>
+
+        <p>Beyond rushing to solutions, there are three habits that separate real problem solving from going through the motions.</p>
+
+        <p><strong>First, write down a real problem description.</strong> If it is not written down, it never happened. A one-sentence statement is rarely enough. You need to know what is failing, how it is failing, where and when it was detected, how many parts are affected, and what is in quarantine. Just as important, you need to know where and when it is <em>not</em> happening. If you have two lines running the exact same part and only one of them is failing, you just narrowed your search.</p>
+
+        <p><strong>Second, remember that 5-Why and Fishbone diagrams do not give you a root cause.</strong> They are great tools for brainstorming and narrowing things down, but at the end of the day, they only give you a hypothesis. Reality also tends to branch like the roots of a tree rather than following one neat line. You still have to collect data and verify that when you turn the suspected cause on and off, the problem follows it.</p>
+
+        <p><strong>Third, stop ending investigations at "operator error."</strong> I know plenty of facilities that should have the most highly trained workforce on the planet because every time something goes wrong, their corrective action is to retrain the operator. Yet the same problems keep happening. Blaming people kills trust and psychological safety. Once people hear they are the root cause, they stop helping you fix the process—or worse, they start hiding mistakes. A disciplined team stays blameless and looks at the physical occurrence cause, the detection or escape cause (why inspection missed it), and the human factors or systemic issues like lighting, fatigue, or workstation design. Training has a place, but it is for training people on the changes you made to the system, not retraining them on the same broken process.</p>
+
+        <blockquote class="pullquote">
+          <p>“Training has a place, but it is for training people on the changes you made to the system—not retraining them on the same broken process.”</p>
+        </blockquote>
+
+        <!-- FIGURE 4 -->
+        <figure class="figure-card">
+          <div class="figure-title">Figure 4 · Disciplined Diagnosis: Separate Cause From Solution &amp; Stay Blameless</div>
+          <svg viewBox="0 0 680 218" role="img" aria-label="Two-stage problem solving: Diagnose first across Occurrence, Escape, and Systemic causes, then Solve and verify">
+            <!-- Stage 1: Diagnose -->
+            <rect x="6" y="8" width="322" height="202" rx="10" fill="#FAF7F2" stroke="#8B5E2A" stroke-width="1.6" />
+            <rect x="6" y="8" width="322" height="34" rx="10" fill="#8B5E2A" />
+            <rect x="6" y="28" width="322" height="14" fill="#8B5E2A" />
+            <text x="167" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="#FAF7F2" letter-spacing="0.7">STAGE 1 · DIAGNOSE (NO SOLUTIONS YET)</text>
+            <g font-family="Lato, sans-serif" font-size="12" fill="#2C2416">
+              <rect x="22" y="54" width="290" height="40" rx="6" fill="#F5F0E8" stroke="#DFD5C3" />
+              <text x="34" y="71" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#8B5E2A">1. Written Is / Is-Not Description</text>
+              <text x="34" y="86" font-size="11">What, where, when, how many—and where it isn't</text>
+
+              <rect x="22" y="102" width="290" height="40" rx="6" fill="#F5F0E8" stroke="#DFD5C3" />
+              <text x="34" y="119" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#8B5E2A">2. Test Hypotheses With Data</text>
+              <text x="34" y="134" font-size="11">5-Why &amp; Fishbone suggest; turning it on/off proves</text>
+
+              <rect x="22" y="150" width="290" height="48" rx="6" fill="#EDE6D8" stroke="#C8673A" />
+              <text x="34" y="167" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#C8673A">3. Three Blameless Cause Layers</text>
+              <text x="34" y="184" font-size="11">Occurrence · Detection/Escape · Systemic/Human Factors</text>
+            </g>
+
+            <!-- Arrow -->
+            <line x1="333" y1="109" x2="346" y2="109" stroke="#5C7A5C" stroke-width="2.5" />
+            <polygon points="344,103 353,109 344,115" fill="#5C7A5C" />
+
+            <!-- Stage 2: Solve & Lock In -->
+            <rect x="356" y="8" width="318" height="202" rx="10" fill="#FAF7F2" stroke="#5C7A5C" stroke-width="1.6" />
+            <rect x="356" y="8" width="318" height="34" rx="10" fill="#5C7A5C" />
+            <rect x="356" y="28" width="318" height="14" fill="#5C7A5C" />
+            <text x="515" y="30" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="800" fill="#FAF7F2" letter-spacing="0.7">STAGE 2 · SOLVE &amp; LOCK IN</text>
+            <g font-family="Lato, sans-serif" font-size="12" fill="#2C2416">
+              <rect x="372" y="54" width="286" height="40" rx="6" fill="#F5F0E8" stroke="#DFD5C3" />
+              <text x="384" y="71" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#5C7A5C">4. Fix the System, Then Train</text>
+              <text x="384" y="86" font-size="11">Train operators on the new process—not the broken one</text>
+
+              <rect x="372" y="102" width="286" height="40" rx="6" fill="#F5F0E8" stroke="#DFD5C3" />
+              <text x="384" y="119" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#5C7A5C">5. Look Across &amp; Look Ahead (D7)</text>
+              <text x="384" y="134" font-size="11">Replicate on sister lines &amp; update design rules/specs</text>
+
+              <rect x="372" y="150" width="286" height="48" rx="6" fill="#EDE6D8" stroke="#5C7A5C" />
+              <text x="384" y="167" font-family="Montserrat, sans-serif" font-size="10.5" font-weight="800" fill="#5C7A5C">6. Six-Week Check-Back</text>
+              <text x="384" y="184" font-size="11">Verify the fix stuck and didn't break anything else</text>
+            </g>
+          </svg>
+          <figcaption><strong>Hold the fix until you prove the cause:</strong> Separating diagnosis from solution prevents confirmation bias and keeps teams from blaming people for system flaws.</figcaption>
+        </figure>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section class="article-section">
+        <div class="section-kicker">05 · Making Fixes Stick</div>
+        <h2>Preventing Recurrence and Checking Back</h2>
+
+        <p>Once you implement a fix, the work is not quite done. In 8D, this is D7—preventing recurrence—and it is built into CAPA as well. It comes down to two simple questions:</p>
+
+        <aside class="case-study" aria-label="D7 Prevention Questions">
+          <div class="case-study-label">D7 · Preventing Recurrence</div>
+          <h3>Look Across &amp; Look Ahead</h3>
+          <p><strong>Look Across:</strong> Where else in the plant, on similar machines or product lines, could this exact same problem happen today?<br /><br /><strong>Look Ahead:</strong> What design rules, specifications, tolerances, or procedures do we need to update so we do not build this vulnerability into future products?</p>
+        </aside>
+
+        <p>Finally, go back and check your work. On a formal system, internal audits and management reviews should verify that past corrective actions are still in place, that the problem has not returned, and that your fix did not accidentally break something else. Even if you are working on an informal issue with no customer breathing down your neck, putting a reminder on your calendar six weeks out to go look at the process is a simple habit that pays off.</p>
+      </section>
+
+      <!-- CLOSING WRAP-UP -->
+      <section class="wrapup-card">
+        <h2>Continue the Conversation</h2>
+        <p>You can watch or listen to the full <a href="#watch-episode">Episode 3 discussion</a> on YouTube and Spotify. If there is a method we missed or a shop-floor lesson you have learned the hard way, drop a comment on the video and let us know.</p>
+      </section>
+
+      <!-- PRINT-ONLY FOOTER -->
+      <footer class="print-footer">
+        The Quality Breakdown · Season 1, Episode 3 · Watch the full episode at youtube.com/watch?v=DAhDb3txr3U · articles.thequalitybreakdown.com
+      </footer>
+
+    </article>
+  </main>
+
+  <!-- COMPANION EPISODE VIDEO & RECOMMENDED RESOURCE -->
+  <section class="companion-band" id="watch-episode" aria-label="Companion Episode and Resources">
+    <div class="companion-inner">
+      <div class="companion-heading">Watch the Episode &amp; Go Deeper</div>
+      <div class="companion-grid">
+        <div class="video-card">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/DAhDb3txr3U"
+              title="Problem Solving: Cutting Through the Alphabet Soup — The Quality Breakdown S01 EP03"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="card-kicker">Season 1 · Episode 3</div>
+          <h3>Problem Solving: Cutting Through the Alphabet Soup</h3>
+          <p>Jerry Rice and Doug Wood unpack 8D, CAPA, A3, Toyota Kata, and Six Sigma—and why real root cause analysis requires separating diagnosis from solutions.</p>
+        </div>
+
+        <div class="resource-card">
+          <div class="card-kicker">Referenced Standards &amp; Guides</div>
+          <h3>Disciplined Problem Solving References</h3>
+          <p>Go beyond filling out a blank 8D form with the formal practitioner guides and root cause methodologies discussed in Episode 3:</p>
+          <div class="resource-meta">
+            <strong>AIAG CQI-20</strong> · Effective Problem Solving Practitioner Guide<br />
+            <strong>SAE AS13000</strong> · Problem Solving Requirements for Suppliers<br />
+            <strong>Duke Okes</strong> · <em>Root Cause Analysis</em> (10-Step Method)
+          </div>
+          <a
+            class="outline-btn"
+            href="https://www.thequalitybreakdown.com/episodes"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Browse All Episodes →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© The Quality Breakdown · Jerry Rice &amp; Doug Wood</span>
+      <span>
+        <a href="../">All Articles</a> ·
+        <a href="https://www.thequalitybreakdown.com/home">Main Website</a> ·
+        <a href="https://www.youtube.com/@TheQualityBreakdown" target="_blank" rel="noopener noreferrer">YouTube Channel</a>
+      </span>
+    </div>
+  </footer>
+
+</body>
+</html>
